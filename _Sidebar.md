@@ -12,4 +12,4 @@
 
 <h3><a href="https://github.com/CarlClasson/MicroGUI/wiki/Contributions">Contributing</a></h3>
 
-<a href="https://github.com/CarlClasson/MicroGUI/wiki/Components">Adding components</a>
+<a href="https://github.com/CarlClasson/MicroGUI/wiki/Adding-components">Adding components</a>
