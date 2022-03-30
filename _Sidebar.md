@@ -9,3 +9,5 @@
 ...
 
 # Guides
+
+<h3><a href="https://github.com/CarlClasson/MicroGUI/wiki/Components">Adding components</a></h3>
