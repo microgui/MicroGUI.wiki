@@ -1,3 +1,6 @@
-## Do you want to contribute to the project? Awesome! 😄 
+Do you want to contribute to the project? Awesome! 😄 
 
-### This is how you can do it:
+This is how you can do it:
+* 
+* 
+* 
