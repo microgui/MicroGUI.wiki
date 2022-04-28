@@ -1,4 +1,4 @@
-The following tools are used within the project.
+The following tools are used within the application.
 
 ## Toolbox
 
