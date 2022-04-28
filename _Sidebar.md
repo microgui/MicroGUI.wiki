@@ -8,7 +8,7 @@
 
 <h3><a href="https://github.com/CarlClasson/MicroGUI/wiki/pages">Pages</a></h3>
 
-<a href="https://github.com/CarlClasson/MicroGUI/wiki/Index">Index</a>
+<a href="https://github.com/CarlClasson/MicroGUI/wiki/Index">Editor</a>
 
 <a href="https://github.com/CarlClasson/MicroGUI/wiki/Simulator">Simulator</a>
 
