@@ -1,6 +1,5 @@
 Do you want to contribute to the project? Awesome! 😄 
 
-This is how you can do it:
-* X
-*  Y 
-*   Z
+Follow the guides here:
+- [Adding components](https://github.com/microgui/MicroGUI/wiki/Adding-components)
+- [Adding tests](https://github.com/microgui/MicroGUI/wiki/Adding-tests)
