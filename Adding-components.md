@@ -180,4 +180,4 @@ Try out your new component and make sure that it works as intended.
 
 You're done! 
 
-![GIF](https://giphy.com/embed/l4FAPaGGeB7D1LfIA)
+![GIF](https://media.giphy.com/media/l4FAPaGGeB7D1LfIA/giphy.gif)
