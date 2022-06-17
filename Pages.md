@@ -1,3 +1,3 @@
 The main pages are:
-- Home
-- Simulator
+- [Editor](https://github.com/microgui/MicroGUI/wiki/Editor)
+- [Simulator](https://github.com/microgui/MicroGUI/wiki/Simulator)
