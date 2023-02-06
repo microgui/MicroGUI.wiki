@@ -16,11 +16,11 @@ Next:
 
 1. Clone the repository
    ```sh
-   git clone https://github.com/CarlClasson/MicroGUI.git
+   git clone https://github.com/microgui/MicroGUI.git
    ```
-2. Change directory to _ui_
+2. Change directory to _MicroGUI_
    ```sh
-   cd saved_location/ui
+   cd saved_location/MicroGUI
    ```
 3. Install NPM packages
    ```sh
